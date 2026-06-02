@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Large datasets and generated outputs
+data/*.json
+data/*.json.gz
+data/*.csv
+data/*.parquet
+data/*.pkl
+outputs/
+models/
+checkpoints/
+
+# Do not ignore data documentation
+!data/README.md

@@ -1,0 +1,6 @@
+# Core notebook dependencies
+jupyter>=1.0.0
+ipykernel>=6.0.0
+requests>=2.31.0
+pyspark>=3.5.0
+findspark>=2.0.1
